@@ -18,3 +18,6 @@
 * Yaakov - N/A
 
 Total 48.5h
+
+
+Remain: oz, amit, paul, neria
